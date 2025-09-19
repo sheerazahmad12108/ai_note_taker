@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">ainotetaker</string>
+
+    <!-- Ad Mobs testing  -->
+    <string name="app_id_testing" translatable="false">ca-app-pub-3940256099942544~33475117139</string>
+    <string name="banner_id_testing" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="interstitial_id_testing" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="app_open_id_testing" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+
+    <string name="language">Language</string>
+    <string name="save">Save</string>
+
+    <string name="walkthrough_title_two"><![CDATA[Record & Transcriber instantly]]></string>
+    <string name="walkthrough_title_three">AI Chat with Your Notes</string>
+    <string name="walkthrough_title_one">Welcome to Smart Noter</string>
+    <string name="walkthrough_desc_one">Never Take note again. Get Automated Summaries.</string>
+    <string name="walkthrough_desc_two">Accurate transcriptions with time stamps and speaker identification</string>
+    <string name="walkthrough_desc_three">Ask anything, get instant answer from your transcripts with AI-Powered chat</string>
+    <string name="original">Original</string>
+    <string name="summary">Summary</string>
+    <string name="ai_assitent">Ai Assistant</string>
+    <string name="back">Back</string>
+    <string name="ask_ai">Ask Smart Noter AI</string>
+    <string name="no_internet_connection">⚠️ No internet connection. Please try again.</string>
+    <string name="ai_note_taker">Ai Note Taker</string>
+    <string name="lets_create_note">Let\'s Chat With Note AI</string>
+    <string name="voice_to_text">Voice to Text</string>
+    <string name="record_audio_with_your_microphone">Record Audio with your Microphone</string>
+    <string name="media_script">Media Script</string>
+    <string name="upload_audio_or_video_file">Upload Audio or Video File</string>
+    <string name="doc_summary">Doc Summary</string>
+    <string name="upload_documents_text_file"><![CDATA[Upload Documents & Text File]]></string>
+    <string name="meeting_minutes">Meeting Minutes</string>
+    <string name="type_or_paste_text_manually">Type or Paste Text Manually</string>
+    <string name="record_your_meetings">Record your meetings.</string>
+    <string name="notes">Notes</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="are_you_sure_delete">Are you sure you want to delete this file? This action cannot be undone</string>
+    <string name="cancel">Cancel</string>
+    <string name="success">Success! Data saved.</string>
+    <string name="tap_to_start_voice_recording">Tap to Start voice recording</string>
+    <string name="no_text_found">No Transcript Found</string>
+    <string name="convert">Convert</string>
+    <string name="text_edit">Text Edit</string>
+    <string name="discard">Discard</string>
+    <string name="updating_successfully">Updated Successfully!</string>
+    <string name="english">English</string>
+    <string name="german">Deutsch</string>
+    <string name="arabic">Arabic</string>
+    <string name="urdu">Urdu</string>
+    <string name="chinese">Chinese</string>
+    <string name="russian">Russian</string>
+    <string name="hindi">Hindi</string>
+    <string name="home">Home</string>
+    <string name="ai_chat">AI Chat</string>
+    <string name="this_app_requires_camera_and_storage_access_to_function_properly">This app requires Camera and Storage access to function properly.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="permission_is_permanantly">Permissions are permanently denied. Please enable them from app settings.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="settings">Settings</string>
+    <string name="share_smart_noter">Share Smart Noter</string>
+    <string name="support">Support</string>
+    <string name="email_support">Email Support</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="like_us_rate_us">Like us, Rate us</string>
+    <string name="version">Version</string>
+    <string name="file_not_found">File not found!</string>
+    <string name="text_viewer">Text Viewer</string>
+    <string name="transcript">Transcript</string>
+    <string name="no_text_received">No text received</string>
+    <string name="clear">Clear</string>
+    <string name="unsupported_file_type">Unsupported file type</string>
+    <string name="brows">Browse</string>
+    <string name="upload_document">Upload document</string>
+    <string name="we_love_to_hear_from_you">We love to hear from you!</string>
+    <string name="how_is_your_experience">How is your Experience with AI Note Taker?</string>
+    <string name="send_feedback">Send Feedback</string>
+    <string name="later">Later</string>
+    <string name="converting">Converting...</string>
+    <string name="saved">Saved!</string>
+    <string name="text_can_not_be_empty">Text cannot be empty</string>
+    <string name="enter_text">Enter text</string>
+    <string name="file_name">File Name</string>
+    <string name="speech_to_text">Speech to text</string>
+    <string name="audio_to_text">Audio to Text</string>
+    <string name="video_to_text">Video to Text</string>
+    <string name="ai_summary">AI Summarizer</string>
+    <string name="minutes_of_meeting">Minutes of Meetings</string>
+    <string name="recent_activities">Recent Activities</string>
+    <string name="view_all">view all</string>
+    <string name="all">All</string>
+</resources>
